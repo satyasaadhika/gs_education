@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpeg">
+  <title>Teacher Profile - BIIT G's Coaching Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">BIIT G's</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="courses.html" class="nav-link">Courses</a></li>
+        <li><a href="teachers.html" class="nav-link">Teachers</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="courses.html" class="btn btn-primary">Join Now</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div style="background:white; border-bottom:1px solid var(--border-color); padding:1rem 0;">
+    <div class="container">
+      <a href="teachers.html" style="font-size:0.9rem; font-weight:600; display:flex; align-items:center; gap:0.5rem; color:var(--text-light);">
+        ← Back to Teachers
+      </a>
+    </div>
+  </div>
+
+  <div id="profile-container" class="container" style="padding-top: 3rem; padding-bottom: 5rem;">
+    <div class="profile-grid">
+      <!-- Sidebar -->
+      <div class="profile-sidebar">
+        <div style="background:white; border:1px solid var(--border-color); border-radius:0.75rem; padding:1.5rem; box-shadow:var(--shadow-sm);">
+          <img id="profile-image" src="" alt="Teacher" class="profile-img">
+          
+          <h2 id="profile-name" style="color:var(--primary-color); font-size:1.5rem; margin-bottom:0.25rem;"></h2>
+          <p id="profile-subject" style="font-weight:600; color:var(--text-light); margin-bottom:1.5rem;"></p>
+
+          <div class="profile-stats">
+            <div class="profile-stat-item">
+              <span><i class="fa-solid fa-graduation-cap"></i></span> <span id="profile-qualification"></span>
+            </div>
+            <div class="profile-stat-item">
+              <span><i class="fas fa-trophy"></i></span> <span id="profile-experience"></span>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.75rem;">
+            <a href="contact.html" class="btn btn-primary" style="width:100%">Enroll in Classes</a>
+            <a href="contact.html" class="btn btn-outline-primary" style="width:100%">Contact for Inquiry</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <div>
+        <div style="background:white; padding:2rem; border-radius:0.75rem; border:1px solid var(--border-color); margin-bottom:2rem;">
+          <h2 style="font-size:1.5rem; color:var(--primary-color); display:flex; align-items:center; gap:0.5rem; margin-bottom:1rem;">
+            <i class="fa-solid fa-user"></i> About <span id="about-name"></span>
+          </h2>
+          <p id="teacher-bio" style="color:var(--text-light); font-size:1.1rem; line-height:1.7; margin-bottom:1.5rem;"></p>
+          
+          <div style="background:var(--bg-light); padding:1.5rem; border-radius:0.5rem;">
+            <h3 style="font-size:1.1rem; margin-bottom:0.5rem;">Teaching Style</h3>
+            <p id="teacher-style" style="font-style:italic; color:var(--text-dark);"></p>
+          </div>
+        </div>
+
+        <h2 style="margin-bottom:1.5rem;">Courses Handled</h2>
+        <div id="teacher-courses-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:1.5rem;">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>
+             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--secondary-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+             BIIT G's
+          </h3>
+          <p style="color: #94a3b8; line-height: 1.6;">Empowering students with knowledge and skills for a brighter future. Excellence in education is our promise.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="courses.html">All Courses</a></li>
+            <li><a href="teachers.html">Our Faculty</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Us</h4>
+          <ul>
+            <li> Near Railway Station Delha, Near Durga Sthan Samir Takiya, Delha Praiya RoadGaya, Delha, Gaya-823002, Bihar</li>
+            <li> +91 07947121692</li>
+            <li> info@biitgs.edu</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 BIIT G's Coaching Center. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
